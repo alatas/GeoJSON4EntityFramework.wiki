@@ -1,4 +1,4 @@
-# GeoJSON Format Specification
+
 
 <table class="docinfo">
   <tr>
